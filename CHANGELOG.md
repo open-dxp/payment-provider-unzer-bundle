@@ -1,6 +1,7 @@
 # Changelog
 
 ## 1.1.1
+- [ENHANCEMENT] PHP 8.5 support, with `unzerdev/php-sdk` 4
 - [CHORE] Check dependencies, code and commits for security issues
 
 ## 1.1.0
