@@ -428,7 +428,7 @@ For details also see https://docs.unzer.com/integrate/php-sdk/installation/#php-
 ***
 
 ## Upstream Origin & Version Transparency
-This project is a fork of the [Pimcore payment-provider-unzer (d76cca0 / v2.0.1)](https://github.com/pimcore/payment-provider-paypal-smart-payment-button/tree/d76cca089cd2c6a60b805409915a66b88918793c), which is © Pimcore GmbH and licensed under GPLv3.
+This project is a fork of the [Pimcore payment-provider-unzer (d76cca0 / v2.0.1)](https://github.com/pimcore/payment-provider-unzer/tree/d76cca089cd2c6a60b805409915a66b88918793c), which is © Pimcore GmbH and licensed under GPLv3.
 
 ## License
 Licensed under the GNU General Public License v3.0 (GPLv3). For details, please see [LICENSE.md](LICENSE.md).
